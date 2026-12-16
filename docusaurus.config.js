@@ -83,7 +83,7 @@ const config = {
       },
         // Украинская версия резюме
       {
-        href: 'https://valerij1.github.io/resume/222.pdf',
+        href: 'https://valerij1.github.io/resume/resume_pdf.pdf',
         label: 'Резюме',
         position: 'right',
         target: '_blank',

@@ -12,7 +12,7 @@ import Background from '@site/src/components/Background';
 
   <div className="resume-pdf-container">
     <iframe
-      src="/resume/222.pdf"
+      src="/resume/resume_pdf.pdf"
       title="Резюме"
     />
   </div>
